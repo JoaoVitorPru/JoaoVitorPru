@@ -7,7 +7,7 @@ Desenvolvedor júnior de Joinville/SC, formado no curso técnico de Análise e D
 - **[Encomendinha](https://github.com/JoaoVitorPru/encomendinha)** — SaaS de encomendas para confeitarias: cardápio online, agendamento por data, sinal pago via Pix direto na conta da confeiteira, agenda de produção e avisos de pedido novo. No ar em [encomendinha.com.br](https://encomendinha.com.br), com cliente real.
 - **[API Auth JWT + RBAC](https://github.com/JoaoVitorPru/api-auth-jwt-rbac)** — API REST em Node.js e TypeScript com JWT, rotação de refresh token, controle de acesso por papéis, auditoria de logs e testes com Jest.
 - **[Dashboard SaaS](https://github.com/JoaoVitorPru/dashboard-saas-react-node)** — dashboard fullstack com React, TypeScript, Node.js, Express e MySQL, com autenticação JWT.
-- **Sites para pequenos negócios** — 3 sites publicados para clientes reais (barbearia, advocacia e odontologia), do levantamento de requisitos à publicação.
+- **Sites para pequenos negócios** — 3 sites publicados para clientes reais, do levantamento de requisitos à publicação: [Grimm Barbershop](https://github.com/JoaoVitorPru/grimm-barbershop-site) · [Odonto Prime](https://github.com/JoaoVitorPru/odonto-prime-site) · [Vivian Andrade Advocacia](https://github.com/JoaoVitorPru/vivian-andrade-advocacia-site)
 
 ## Stack
 
